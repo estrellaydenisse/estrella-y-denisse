@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maquillaje</title>
+
+    <!-- BOOTSTRAP -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        h1 {
+            text-align: center;
+            margin-top: 20px;
+            text-transform: uppercase;
+            color: #c44f8b;
+        }
+
+        h2 {
+            margin-top: 30px;
+            color: #c44f8b;
+        }
+
+        body {
+            background-color: #fff5fa;
+        }
+
+        .section-box {
+            background: white;
+            border-radius: 10px;
+            padding: 25px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .img-side {
+            width: 100%;
+            border-radius: 10px;
+            object-fit: cover;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Maquillaje</h1>
+
+    <!-- Preparación de la piel -->
+    <div class="section-box">
+        <div class="row">
+            <div class="col-md-8">
+                <h2>Preparación de la piel</h2>
+                <p>Antes de maquillar, la piel debe estar limpia e hidratada.</p>
+
+                <ul class="list-group">
+                    <li class="list-group-item"><strong>Limpieza:</strong> Lava tu rostro con un limpiador adecuado a tu tipo de piel.</li>
+                    <li class="list-group-item"><strong>Tónico (opcional):</strong> Equilibra el pH de la piel y cierra los poros.</li>
+                    <li class="list-group-item"><strong>Hidratante:</strong> Aplica una crema ligera o humectante.</li>
+                    <li class="list-group-item"><strong>Protector solar:</strong> Paso indispensable, incluso si el maquillaje tiene FPS.</li>
+                    <li class="list-group-item"><strong>Primer o prebase:</strong> Suaviza la piel y ayuda a que el maquillaje dure más.</li>
+                </ul>
+            </div>
+
+            <!-- IMAGEN -->
+            <div class="col-md-4">
+                <img src="preparacion piel.jpg" class="img-side" alt="Preparación de la piel">
+            </div>
+        </div>
+    </div>
+
+    <!-- Rostro -->
+    <div class="section-box">
+        <div class="row">
+            <div class="col-md-8">
+                <h2>Rostro</h2>
+                <p>Después de la preparación de la piel:</p>
+
+                <ul class="list-group">
+                    <li class="list-group-item"><strong>Base de maquillaje:</strong> Aplica una base del tono de tu piel con brocha, esponja o dedos.</li>
+                    <li class="list-group-item"><strong>Corrector:</strong> Úsalo en ojeras, granitos o manchas.</li>
+                    <li class="list-group-item"><strong>Polvo suelto o compacto:</strong> Sella el maquillaje y controla el brillo.</li>
+                    <li class="list-group-item"><strong>Contorno (opcional):</strong> Define el rostro aplicando un polvo más oscuro en los laterales.</li>
+                    <li class="list-group-item"><strong>Iluminador:</strong> Aplica en los puntos altos del rostro para un efecto luminoso.</li>
+                </ul>
+            </div>
+
+            <!-- IMAGEN -->
+            <div class="col-md-4">
+                <img src="rostro.jpg" class="img-side" alt="Maquillaje del rostro">
+            </div>
+        </div>
+    </div>
+
+    <!-- Ojos -->
+    <div class="section-box">
+        <div class="row">
+            <div class="col-md-8">
+                <h2>Ojos</h2>
+                <p>Para destacar la mirada:</p>
+
+                <ul class="list-group">
+                    <li class="list-group-item"><strong>Sombra:</strong> Aplica sombra en los párpados para dar profundidad al ojo.</li>
+                    <li class="list-group-item"><strong>Delineador:</strong> Traza una línea a lo largo de las pestañas para intensificar la mirada.</li>
+                    <li class="list-group-item"><strong>Máscara de pestañas:</strong> Riza y alarga las pestañas con máscara para abrir la mirada.</li>
+                    <li class="list-group-item"><strong>Cejas:</strong> Define las cejas con lápiz o gel para un acabado perfecto.</li>
+                </ul>
+            </div>
+
+            <!-- IMAGEN -->
+            <div class="col-md-4">
+                <img src="ojos.jpg" class="img-side" alt="Maquillaje de ojos">
+            </div>
+        </div>
+    </div>
+
+    <!-- Labios -->
+    <div class="section-box">
+        <div class="row">
+            <div class="col-md-8">
+                <h2>Labios</h2>
+                <p>El toque final para un maquillaje completo:</p>
+
+                <ul class="list-group">
+                    <li class="list-group-item"><strong>Exfoliar:</strong> Exfolia tus labios antes de aplicar cualquier producto.</li>
+                    <li class="list-group-item"><strong>Perfilar:</strong> Delinea los labios para definir su forma.</li>
+                    <li class="list-group-item"><strong>Labial:</strong> Aplica un labial de tu tono favorito, ya sea mate, cremoso o gloss.</li>
+                </ul>
+            </div>
+
+            <!-- IMAGEN -->
+            <div class="col-md-4">
+                <img src="labios.jpg" class="img-side" alt="Maquillaje de labios">
+            </div>
+        </div>
+    </div>
+
+    <!-- SECCIÓN ACORDEÓN CENTRADO TIPO TARJETA -->
+<div class="card mx-auto my-4 p-4" style="max-width: 800px; border-radius: 12px; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
+    <h2 class="text-center mb-3">Tips extra de maquillaje</h2>
+
+    <div class="accordion" id="accordionTips">
+        <div class="accordion-item">
+            <h2 class="accordion-header" id="tip1">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#c1" aria-expanded="true">
+                    Cómo hacer que el maquillaje dure más
+                </button>
+            </h2>
+            <div id="c1" class="accordion-collapse collapse show" data-bs-parent="#accordionTips">
+                <div class="accordion-body">
+                    Usa fijador en spray al finalizar y evita tocarte el rostro durante el día.
+                </div>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <h2 class="accordion-header" id="tip2">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#c2">
+                    Truco para labios más voluminosos
+                </button>
+            </h2>
+            <div id="c2" class="accordion-collapse collapse" data-bs-parent="#accordionTips">
+                <div class="accordion-body">
+                    Aplica gloss solo en el centro de los labios para un efecto de volumen natural.
+                </div>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <h2 class="accordion-header" id="tip3">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#c3">
+                    Sombra más intensa
+                </button>
+            </h2>
+            <div id="c3" class="accordion-collapse collapse" data-bs-parent="#accordionTips">
+                <div class="accordion-body">
+                    Humedece ligeramente la brocha para lograr un color más pigmentado.
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<!-- BOOTSTRAP JS -->
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js"></script>
+
+</body>
+</html>
